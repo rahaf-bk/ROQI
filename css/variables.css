@@ -1,0 +1,36 @@
+:root{
+    /*Main Brand Colors*/
+    --color-dark:#33251F;
+    --color-mocha:#594337;
+    --color-cocoa:#806454;
+    --color-ivory:#F8F5EF;
+    --color-champagne:#D8C4B0;
+
+    /*Autumn Collection Colors*/
+    --color-autumn-mocha: #705447;
+    --color-caramel: #B98252;
+    --color-autumn-ivory: #F3EBDD;
+    --color-deep-brown: #3D2B24;
+
+    /*Background Colors*/
+    --bg-primary: var(--color-ivory);
+    --bg-dark: var(--color-dark);
+
+    /*Text Colors*/
+     --text-light: var(--color-ivory);
+    --text-dark: var(--color-dark);
+    --text-secondary: var(--color-cocoa);
+
+    /* Accent Colors*/
+     --accent-primary: var(--color-champagne);
+    --accent-secondary: var(--color-caramel);
+    
+    /*Typography */
+     --font-arabic: "Zain", sans-serif;
+    --font-english: "Cormorant Garamond", serif;
+
+
+
+
+
+}

@@ -1,0 +1,2260 @@
+/*navbar*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: var(--font-arabic) ;
+}
+/*NAVBAR */
+
+.main-header {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1000;
+    background: transparent;
+}
+
+
+.navbar {
+    width: 92%;
+    max-width: 1400px;
+    min-height: 90px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    direction: rtl;
+    background: transparent;
+
+   
+}
+
+/* LOGO */
+
+.logo {
+    color: var(--color-ivory);
+    text-decoration: none;
+    font-size: 34px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+.logo-imag{
+    width: 120px;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin-right: 60px;
+    
+    
+}
+
+.nav-links a {
+    color: var(--color-ivory);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 400;
+    transition: color 0.3s ease;
+    
+}
+
+.nav-links a:hover {
+    color: var(--color-champagne);
+}
+/*HERO SECTION*/
+
+
+.hero {
+    min-height: 100vh;
+    padding: 112px 5% 48px;
+    display: flex;
+    background:var(--bg-dark);
+    align-items: center;
+    justify-content: center;
+    text-align: right;
+    direction: rtl;
+    overflow: hidden;
+}
+
+
+/* DARK OVERLAY */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image: url("../images/hero/roqi-line-pattern.png");
+    background-size: 360px 360px;
+    background-repeat:repeat;
+    background-position: center;
+
+    opacity: 0.18;
+    z-index: 0;
+    pointer-events: none;
+
+}
+.logo, .nav-links a{
+    font-family: var(--font-arabic);
+}
+
+/* HERO CONTENT */
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+
+    width: 85%;
+    max-width: 850px;
+
+    color: var(--color-ivory);
+}
+
+.hero-content h4 {
+    font-size: 30px;
+    font-weight:700;
+    line-height: 1.5;
+
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 1;
+
+    margin-bottom: 35px;
+}
+.hero-logo {
+    width: 350px;
+    height: auto;
+    max-width: 80%;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 10px;
+    margin-bottom: 10px;
+    clip-path: inset(0 0 0 100%);
+    animation: logoReveal 4s ease forwards;
+}
+
+/* HERO BUTTON */
+
+.hero-btn {
+    display: inline-block;
+
+    padding: 5px 18px;
+
+    
+    background-color: var(--color-ivory);
+    color: var(--color-mocha);
+    text-decoration: none;
+    font-size: 17px;
+    font-family: var(--font-english);
+    letter-spacing: 4px;
+    font-family: var(--font-arabic);
+
+    transition: all 0.3s ease;
+    border-radius: 20px;
+    scroll-behavior: smooth;
+}
+
+.hero-btn:hover {
+    color: var(--color-ivory);
+    background-color: var(--color-mocha);
+    border: 1px solid var(--color-champagne);
+    
+}
+
+    
+
+.hero-content h1 {
+    font-family: var(--font-arabic);
+    font-size: 30px;
+    font-weight: 650;
+}
+
+.hero-content p {
+    font-family: var(--font-arabic);
+    font-size: 16px;
+    font-weight: 400;
+}
+
+
+@keyframes logoReveal {
+    from {
+        clip-path: inset(0 0 0 100%);
+    }
+
+    to {
+        clip-path: inset(0 0 0 0);
+    }
+}
+ /*FEATURED COLLECTION*/
+
+.featured-collection {
+    width: 100%;
+    padding: 100px 8%;
+    background-color: var(--color-ivory);
+    direction: rtl;
+}
+
+/* COLLECTION HEADING */
+
+.collection-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.collection-heading h2 {
+    font-family: var(--font-arabic);
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--color-dark);
+    margin-bottom: 15px;
+}
+
+.collection-heading p {
+    font-family: var(--font-arabic);
+    font-size: 19px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+/*FEATURED COLLECTION*/
+
+.featured-collection {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 100px 5%;
+    background-color: var(--color-ivory);
+    direction: rtl;
+}
+
+/* BLURRED BACKGROUND */
+
+.featured-collection::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+
+    background-image:
+        url("../images/collection/autumn-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    filter: blur(7px);
+    transform: scale(1.04);
+}
+
+.featured-collection::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: rgba(248, 245, 239, 0.88);
+}
+
+
+/*COLLECTION HEADING*/
+
+.collection-heading {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 100px;
+}
+
+.collection-label {
+    display: block;
+    font-family: var(--font-english);
+    font-size: 13px;
+    letter-spacing: 4px;
+    color: var(--color-cocoa);
+    margin-bottom: 20px;
+}
+
+.collection-heading h2 {
+    font-family: var(--font-arabic);
+    font-size: 65px;
+    color: var(--color-dark);
+    margin-bottom: 20px;
+}
+
+.collection-heading p {
+    font-family: var(--font-arabic);
+    font-size: 19px;
+    line-height: 2;
+    color: var(--color-mocha);
+}
+
+.collection-stats {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin-top: 35px;
+}
+
+.collection-stats span {
+    font-family: var(--font-english);
+    font-size: 18px;
+    letter-spacing: 1px;
+    color: var(--color-cocoa);
+}
+
+
+/*PIECES SECTION*/
+
+.pieces-section {
+    width: 100%;
+}
+
+.pieces-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.pieces-heading h3 {
+    font-family: var(--font-arabic);
+    font-size: 38px;
+    color: var(--color-dark);
+    margin-bottom: 8px;
+}
+
+.pieces-heading p {
+    font-family: var(--font-english);
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: var(--color-cocoa);
+}
+
+
+/*HORIZONTAL CAROUSEL*/
+
+.pieces-track {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    padding: 35px 5% 55px;
+
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+
+    scrollbar-width: thin;
+    scrollbar-color:
+        var(--color-champagne) transparent;
+}
+
+.pieces-track::-webkit-scrollbar {
+    height: 5px;
+}
+
+.pieces-track::-webkit-scrollbar-thumb {
+    background-color: var(--color-champagne);
+    border-radius: 10px;
+}
+
+
+/*PIECE CARD */
+
+.piece-card {
+    flex: 0 0 260px;
+
+    position: relative;
+
+    background-color: rgba(248, 245, 239, 0.95);
+
+    border: 1px solid var(--color-champagne);
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    scroll-snap-align: center;
+
+    /*transform: scale(0.90);
+    opacity: 0.78;*/
+
+    transition:
+        transform 0.5s ease,
+        opacity 0.5s ease,
+        box-shadow 0.5s ease;
+}
+
+/* ACTIVE CARD */
+
+.piece-card.active {
+    flex-basis: 290px;
+    transform: scale(1.05);
+    opacity: 1;
+
+    box-shadow:
+        0 15px 40px rgba(89, 67, 55, 0.15);
+}
+/* HOVER EFFECT */
+
+@media (hover: hover) {
+    .piece-card:hover {
+        transform: scale(1.05) translateY(-10px);
+        opacity: 1;
+
+        box-shadow:
+            0 15px 40px rgba(89, 67, 55, 0.18);
+
+        z-index: 3;
+    }
+}
+
+.piece-number {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 2;
+
+    font-family: var(--font-english);
+    font-size: 13px;
+    color: var(--color-cocoa);
+}
+
+
+/*PIECE IMAGE*/
+
+.piece-image {
+    width: 100%;
+    height: 320px;
+    background-color: var(--color-ivory);
+}
+
+.piece-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+@media (hover: hover) {
+    .piece-image img {
+        transition: transform 0.6s ease;
+    }
+
+    .piece-card:hover .piece-image img {
+        transform: scale(1.06);
+    }
+}
+
+/*PIECE INFO*/
+
+.piece-info {
+    padding: 22px 18px;
+    text-align: center;
+}
+
+.piece-category {
+    font-family: var(--font-english);
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--color-cocoa);
+}
+.piece-info h4 {
+    font-family: var(--font-english);
+    font-size: 21px;
+    font-weight: 500;
+    color: var(--color-dark);
+    margin: 12px 0;
+}
+
+.piece-info p {
+    font-family: var(--font-english);
+    font-size: 13px;
+    font-style: italic;
+    color: var(--color-cocoa);
+}
+.piece-hint{
+    display: block;
+    margin-top: 16px;
+    font-family: var(--font-arabic);
+    font-size: 13px;
+    color: var(--color-cocoa);
+    transition: color 0.3s ease;
+    cursor: pointer;
+
+}
+
+.piece-card:hover .piece-hint{
+    color: var(--color-caramel);
+}
+
+
+/*COLOR INDICATORS*/
+
+.piece-colors {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+/* COLOR DOTS */
+
+.piece-colors label {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    border: 1px solid rgba(89, 67, 55, 0.2);
+    cursor: pointer;
+    display: inline-block;
+}
+
+/* COLOR DOT BACKGROUNDS */
+
+.piece-colors .mocha {
+    background: #594337;
+}
+
+.piece-colors .caramel {
+    background: #B98252;
+}
+
+.piece-colors .ivory {
+    background: #F3EBDD;
+}
+
+
+/* =========================
+   COLOR SWITCH
+========================= */
+
+/* HIDE RADIO INPUTS */
+
+.piece-card input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+    pointer-events: none;
+}
+
+/* HIDE ALL COLOR IMAGES */
+
+.piece-card .piece-image img {
+    display: none;
+}
+
+
+/* =========================
+   SHOW SELECTED COLOR
+========================= */
+
+#coat-mocha:checked ~ .piece-image .coat-mocha,
+#coat-caramel:checked ~ .piece-image .coat-caramel,
+#coat-ivory:checked ~ .piece-image .coat-ivory,
+
+#dress-caramel:checked ~ .piece-image .dress-caramel,
+#dress-mocha:checked ~ .piece-image .dress-mocha,
+
+#cardigan-ivory:checked ~ .piece-image .cardigan-ivory,
+#cardigan-caramel:checked ~ .piece-image .cardigan-caramel,
+
+#skirt-mocha:checked ~ .piece-image .skirt-mocha,
+#skirt-ivory:checked ~ .piece-image .skirt-ivory,
+
+#trousers-ivory:checked ~ .piece-image .trousers-ivory,
+#trousers-mocha:checked ~ .piece-image .trousers-mocha,
+
+#blouse-ivory:checked ~ .piece-image .blouse-ivory,
+#blouse-caramel:checked ~ .piece-image .blouse-caramel,
+
+#sweater-mocha:checked ~ .piece-image .sweater-mocha,
+#sweater-ivory:checked ~ .piece-image .sweater-ivory,
+
+#outerwear-caramel:checked ~ .piece-image .outerwear-caramel,
+#outerwear-mocha:checked ~ .piece-image .outerwear-mocha {
+    display: block;
+    animation: pieceReveal 1s ease both;
+}
+
+
+/* =========================
+   SOFT FADE + ZOOM
+========================= */
+
+@keyframes pieceReveal {
+    from {
+        opacity: 0;
+        transform: scale(1.04);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* =========================
+   SELECTED COLOR OUTLINE
+========================= */
+
+/* COAT */
+
+#coat-mocha:checked ~ .piece-info label[for="coat-mocha"],
+#coat-caramel:checked ~ .piece-info label[for="coat-caramel"],
+#coat-ivory:checked ~ .piece-info label[for="coat-ivory"],
+
+/* DRESS */
+
+#dress-caramel:checked ~ .piece-info label[for="dress-caramel"],
+#dress-mocha:checked ~ .piece-info label[for="dress-mocha"],
+
+/* CARDIGAN */
+
+#cardigan-ivory:checked ~ .piece-info label[for="cardigan-ivory"],
+#cardigan-caramel:checked ~ .piece-info label[for="cardigan-caramel"],
+
+/* SKIRT */
+
+#skirt-mocha:checked ~ .piece-info label[for="skirt-mocha"],
+#skirt-ivory:checked ~ .piece-info label[for="skirt-ivory"],
+
+/* TROUSERS */
+
+#trousers-ivory:checked ~ .piece-info label[for="trousers-ivory"],
+#trousers-mocha:checked ~ .piece-info label[for="trousers-mocha"],
+
+/* BLOUSE */
+
+#blouse-ivory:checked ~ .piece-info label[for="blouse-ivory"],
+#blouse-caramel:checked ~ .piece-info label[for="blouse-caramel"],
+
+/* SWEATER */
+
+#sweater-mocha:checked ~ .piece-info label[for="sweater-mocha"],
+#sweater-ivory:checked ~ .piece-info label[for="sweater-ivory"],
+
+/* OUTERWEAR */
+
+#outerwear-caramel:checked ~ .piece-info label[for="outerwear-caramel"],
+#outerwear-mocha:checked ~ .piece-info label[for="outerwear-mocha"] {
+    outline: 1px solid var(--color-dark);
+    outline-offset: 3px;
+}
+/* SCROLL HINT */
+
+.scroll-hint {
+    text-align: center;
+    font-family: var(--font-arabic);
+    font-size: 14px;
+    color: var(--color-cocoa);
+    margin-top: 25px;
+}
+/* FULL CARD CLICK */
+
+.piece-card {
+    position: relative;
+}
+
+.piece-card-link {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+}
+
+/* KEEP COLOR OPTIONS CLICKABLE */
+
+.piece-colors {
+    position: relative;
+    z-index: 3;
+}
+
+.piece-number {
+    pointer-events: none;
+}
+/* PIECE DETAILS MODAL */
+
+.piece-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.piece-modal:target {
+    display: flex;
+}
+
+/* BACKDROP */
+
+.modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(35, 25, 20, 0.65);
+}
+
+/* MODAL CARD */
+
+.modal-content {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    width: 820px;
+    max-width: 100%;
+    max-height: 85vh;
+
+    background: var(--color-ivory);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* PRODUCT IMAGE */
+
+.modal-content > img {
+    width: 48%;
+    min-height: 470px;
+    object-fit: cover;
+    display: block;
+}
+
+/* INFORMATION */
+
+.modal-info {
+    flex: 1;
+    padding: 45px 35px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    text-align: left;
+}
+
+/* BRAND */
+
+.modal-info > span {
+    font-family: var(--font-english);
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: var(--color-cocoa);
+    margin-bottom: 22px;
+}
+
+/* PRODUCT NAME */
+
+.modal-info h2 {
+    font-family: var(--font-english);
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1.3;
+    color: var(--color-dark);
+    margin-bottom: 8px;
+}
+
+/* SUBTITLE */
+
+.modal-info .model-subtitle {
+    font-family: var(--font-english);
+    font-size: 15px;
+    font-style: italic;
+    color: var(--color-cocoa);
+    margin-bottom: 22px;
+}
+
+/* DESCRIPTION */
+
+.modal-info .model-description {
+    font-family: var(--font-english);
+    font-size: 14px;
+    line-height: 1.9;
+    color: var(--color-mocha);
+    max-width: 290px;
+    margin-bottom: 28px;
+}
+
+/* IMPORTANT NOTE */
+
+.modal-note {
+    width: 100%;
+    border-top: 1px solid var(--color-champagne);
+    padding-top: 20px;
+    margin-bottom: 25px;
+}
+
+.model-note {
+    text-align: right;
+}
+
+.model-note h3 {
+    font-family: var(--font-arabic);
+    font-size: 19px;
+    font-weight: 600;
+    color: var(--color-dark);
+    margin-bottom: 6px;
+}
+
+.model-note p {
+    font-family: var(--font-arabic);
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--color-cocoa);
+}
+
+/* ORDER BUTTON */
+
+.modal-order-btn {
+    display: inline-block;
+    width: 100%;
+    padding: 11px 20px;
+
+    background-color: var(--color-dark);
+    color: var(--color-ivory);
+
+    font-family: var(--font-arabic);
+    font-size: 17px;
+    text-align: center;
+    text-decoration: none;
+
+    border: 1px solid var(--color-dark);
+    border-radius: 5px;
+
+    transition: all 0.3s ease;
+}
+
+.modal-order-btn:hover {
+    background-color: transparent;
+    color: var(--color-dark);
+}
+
+/* CLOSE BUTTON */
+
+.modal-close {
+    position: absolute;
+    top: 12px;
+    left: 15px;
+    z-index: 3;
+
+    color: var(--color-dark);
+    text-decoration: none;
+    font-size: 28px;
+    line-height: 1;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .piece-modal {
+        padding: 15px;
+    }
+
+    .modal-content {
+        flex-direction: column;
+        width: 100%;
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+
+    .modal-content > img {
+        width: 100%;
+        min-height: 0;
+        height: 270px;
+        object-fit: cover;
+    }
+
+    .modal-info {
+        padding: 28px 25px;
+        align-items: flex-start;
+    }
+
+    .modal-info h2 {
+        font-size: 27px;
+    }
+
+    .modal-info .model-description {
+        max-width: 100%;
+    }
+
+    .modal-note {
+        margin-bottom: 20px;
+    }
+
+    .modal-order-btn {
+        width: 100%;
+    }
+}
+
+
+/*STYLED LOOKS*/
+
+.styled-looks {
+    padding:  10px 50px 6%;
+    background-color: var(--color-ivory);
+    direction: rtl;
+}
+
+
+/* SECTION HEADING */
+
+.looks-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 22px;
+}
+
+.looks-heading span {
+    font-family: var(--font-english);
+    font-size: 20px;
+    letter-spacing: 4px;
+    color: var(--color-cocoa);
+}
+
+.looks-heading h2 {
+    font-family: var(--font-arabic);
+    font-size: 34px;
+    color: var(--color-dark);
+    margin: 8px 0;
+}
+
+.looks-heading p {
+    font-family: var(--font-arabic);
+    font-size: 15px;
+    line-height: 2;
+    color: var(--color-mocha);
+}
+
+
+/* LOOKS CONTAINER */
+
+.looks-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    align-items: stretch;
+}
+
+
+/* LOOK CARD */
+
+.look-card {
+    background-color: #FAF8F4;
+    border-radius: 20px;
+    border: 1px solid var(--color-champagne);
+    overflow: hidden;
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.look-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(89, 67, 55, 0.12);
+}
+
+
+/* IMAGE */
+
+.look-image {
+    position: relative;
+    height: 490px;
+    overflow: hidden;
+    background-color: var(--color-ivory);
+}
+
+.look-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.look-card:hover .look-image img {
+    transform: scale(1.04);
+}
+
+.look-number {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    font-family: var(--font-english);
+    font-size: 18px;
+    color: white;
+    
+    padding: 8px 13px;
+}
+
+
+/* LOOK INFO */
+
+.look-info {
+    padding: 14px;
+}
+
+.look-category {
+    font-family: var(--font-english);
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--color-cocoa);
+}
+
+
+
+.look-info > p {
+    font-family: var(--font-arabic);
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--color-mocha);
+}
+
+
+/* STYLING TIP */
+
+.styling-tip {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid var(--color-champagne);
+}
+
+.styling-tip span {
+    font-family: var(--font-english);
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--color-caramel);
+}
+
+.styling-tip p {
+    font-family: var(--font-english);
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--color-cocoa);
+    margin-top: 8px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .looks-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .styled-looks {
+        padding: 30px 50px 45px;
+        background-color: var(--color-ivory);
+        direction: rtl;
+    }
+
+    .looks-heading h2 {
+        font-size: 38px;
+    }
+
+    .looks-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .look-image {
+        height: 450px;
+    }
+
+}
+ /* PHILOSOPHY SECTION 
+
+.Philosophy {
+    position: relative;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    direction: rtl;
+
+    background-image: url("../images/hero/philosofy-brand.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+   
+
+
+}
+
+.Philosophy-content {
+    width: 48%;
+    margin-left: 5%;
+    text-align: right;
+    padding-right: 40px;
+}
+
+.Philosophy-content span {
+    display: block;
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    margin-bottom: 20px;
+    
+}
+
+.Philosophy-content h2 {
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.5;
+    color: var(--color-dark);
+    margin-bottom: 25px;
+}
+
+.Philosophy-content p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 2;
+    color: var(--text-secondary);
+    margin-bottom: 15px;
+}
+
+.Philosophy-content a {
+    display: inline-block;
+    color: var(--color-dark);
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 20px;
+    border-bottom: 1px solid var(--accent-primary);
+    padding-bottom: 6px;
+}
+.Philosophy-content a {
+    display: inline-block;
+    background-color: var(--color-mocha);
+    color: var(--color-ivory);
+    font-size: 17px;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    margin-top: 20px;
+    transition: background-color 0.4s ease;
+}
+
+.Philosophy-content a:hover {
+    background-color: var(--color-dark);
+}
+    */
+.footer{
+    
+    min-height: 40vh;
+    width: 100%;
+    background-color: #594337;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+.img-footer{
+    width: 80px;
+    padding-top: 10px;
+    
+    
+}
+.footer p{
+    color: var(--color-ivory);
+    text-align: center;
+    padding-top: 20px;
+    font-size: 20px;
+    font-family: "Zain";
+   
+    
+}
+.footer .child{
+    color: white;
+    text-align: center;
+    padding-top: 10px;
+    font-size: 10px;
+    font-family: "Zain";
+    padding-top: 20px;
+
+}
+/* =================================
+   HOME PAGE RESPONSIVE
+================================= */
+
+/* TABLET */
+@media (max-width: 1000px) {
+
+    /* HERO */
+    .hero {
+        min-height: 85vh;
+        padding: 120px 30px 60px;
+    }
+
+    .hero-content {
+        width: 90%;
+    }
+
+    .hero-logo {
+        width: 300px;
+    }
+
+    /* STYLED LOOKS */
+    .looks-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .look-image {
+        height: 400px;
+    }
+}
+
+
+/* MOBILE */
+@media (max-width: 700px) {
+
+    /* HERO */
+    .hero {
+        min-height: 100svh;
+        padding: 120px 22px 60px;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .hero-logo {
+        width: 260px;
+        max-width: 75vw;
+        margin-bottom: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+        line-height: 1.5;
+        margin-bottom: 12px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+        line-height: 1.9;
+        margin-bottom: 25px;
+    }
+
+    .hero-btn {
+        font-size: 17px;
+        padding: 20px 20px;
+    }
+
+    /* STYLED LOOKS */
+    .styled-looks {
+        padding: 45px 20px;
+    }
+
+    .looks-heading {
+        margin-bottom: 30px;
+    }
+
+    .looks-heading span {
+        font-size: 14px;
+        letter-spacing: 3px;
+    }
+
+    .looks-heading h2 {
+        font-size: 32px;
+    }
+
+    .looks-heading p {
+        font-size: 15px;
+    }
+
+    .looks-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .look-image {
+        height: 380px;
+    }
+
+    .look-info {
+        padding: 18px;
+    }
+
+    /* FOOTER */
+    .footer {
+        min-height: 230px;
+        padding: 30px 20px;
+    }
+
+    .img-footer {
+        width: 70px;
+    }
+
+    .footer p {
+        font-size: 16px;
+    }
+}
+
+
+
+/* =========================================
+   ROQI HERO — BOUTIQUE + EDITORIAL TEXT
+   ========================================= */
+
+
+
+.hero-layout {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(320px, 0.92fr) minmax(420px, 1.08fr);
+    align-items: center;
+    gap: clamp(20px, 3.5vw, 58px);
+    direction: rtl;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 590px;
+    justify-self: start;
+    color: var(--color-ivory, #F8F5EF);
+    text-align: right;
+}
+
+.hero-eyebrow {
+    display: inline-block;
+    margin-bottom: 22px;
+    color: var(--color-champagne, #D8C4B0);
+    font-family: var(--font-arabic, "Zain"), sans-serif;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.hero-content h1 {
+    margin: 0 0 22px;
+    color: var(--color-ivory, #F8F5EF);
+    font-family: var(--font-arabic, "Zain"), sans-serif;
+    font-size: clamp(34px, 3.4vw, 52px);
+    font-weight: 700;
+    line-height: 1.45;
+}
+
+.hero-content p {
+    max-width: 540px;
+    margin: 0 0 16px;
+    color: rgba(248, 245, 239, 0.88);
+    font-family: var(--font-arabic, "Zain"), sans-serif;
+    font-size: clamp(18px, 1.45vw, 22px);
+    font-weight: 400;
+    line-height: 1.9;
+}
+
+.hero-signature {
+    display: block;
+    margin: 18px 0 28px;
+    color: var(--color-champagne, #D8C4B0);
+    font-family: var(--font-arabic, "Zain"), sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+
+.hero-boutique {
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 1000px) {
+    .hero {
+        padding: 120px 4% 45px;
+    }
+
+    .hero-layout {
+        grid-template-columns: minmax(270px, 0.9fr) minmax(330px, 1.1fr);
+        gap: 18px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(31px, 4vw, 42px);
+    }
+}
+
+
+
+/* HERO BOUTIQUE SIZE REFINEMENT */
+.hero-layout {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: clamp(18px, 2.5vw, 38px);
+}
+
+.hero-boutique {
+    min-width: 0;
+    justify-self: center;
+}
+
+@media (max-width: 1000px) and (min-width: 769px) {
+    }
+
+
+    /* =====================================================================
+       ROQI | رُقي — Design Tokens & Palette
+       Easily adjust variables below when integrating into the main site.
+       ===================================================================== */
+    .roqi-boutique-root{
+      /* Page background (dark warm brown) */
+      --bg-dark: #33251F;
+      --bg-dark-deep: #261B16;
+
+      /* Boutique neutral architectural palette */
+      --ivory: #F8F5EF;
+      --cream: #F3EBDD;
+      --oatmeal: #EAE2D6;
+      --beige: #E2D5C5;
+      --warm-stone: #D7CCC0;
+      --champagne: #D8C4B0;
+      --soft-greige: #CBC1B5;
+      --taupe: #B5A393;
+      --caramel: #B98252;
+      --caramel-light: #CFA175;
+      --caramel-dark: #96663D;
+      --soft-cocoa: #806454;
+      --espresso-shadow: rgba(38, 25, 19, 0.42);
+
+      /* Door animation & perspective */
+      --door-duration: 1.8s;
+      --door-ease: cubic-bezier(0.22, 0.9, 0.24, 1);
+      --door-open-angle: 122deg;
+
+      /* Responsive stage sizing — preserves architectural proportions */
+      --boutique-width: min(480px, 100%);
+    }
+
+    .roqi-boutique-root *, .roqi-boutique-root *::before, .roqi-boutique-root *::after{
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    .roqi-boutique-root, .roqi-boutique-root{
+      min-height: 100%;
+      width: 100%;
+      background: transparent;
+      color: var(--ivory);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* Independent centered wrapper — completely transparent background for easy site embedding */
+    .roqi-boutique-root .stage-wrapper{
+      min-height: 100%;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      gap: 0;
+      background: transparent;
+    }
+
+    /* Outer 2.5D perspective container */
+    .roqi-boutique-root .boutique-viewport{
+      width: var(--boutique-width);
+      max-width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      perspective: 2200px;
+      perspective-origin: 50% 56%;
+      position: relative;
+      /* Soft ambient grounding shadow on dark brown background */
+      filter: drop-shadow(0 30px 44px rgba(18, 12, 9, 0.55));
+    }
+
+    /* Subtle interactive 2.5D storefront assembly */
+    .roqi-boutique-root .boutique{
+      width: 100%;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transform-style: preserve-3d;
+      transition: none;
+    }
+
+    /* =====================================================================
+       1. CROWN CORNICE & ENTABLATURE
+       ===================================================================== */
+    .roqi-boutique-root .cornice{
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      z-index: 12;
+      transform: translateZ(18px);
+    }
+
+    .roqi-boutique-root .cornice-cap{
+      width: 100%;
+      height: clamp(8px, 1.3vw, 14px);
+      background: linear-gradient(180deg, #FCF9F4 0%, var(--ivory) 55%, var(--warm-stone) 100%);
+      border-radius: 3px 3px 1px 1px;
+      box-shadow:
+        0 2px 0 rgba(128, 100, 84, 0.25),
+        0 8px 18px rgba(30, 20, 14, 0.24);
+    }
+
+    .roqi-boutique-root .cornice-step{
+      width: 97.6%;
+      height: clamp(7px, 1.1vw, 11px);
+      background: linear-gradient(180deg, var(--cream) 0%, var(--beige) 100%);
+      border-bottom: 1px solid rgba(128, 100, 84, 0.28);
+      box-shadow: inset 0 2px 4px rgba(128, 100, 84, 0.14);
+    }
+
+    /* Sign fascia band holding the real boutique sign plaque */
+    .roqi-boutique-root .fascia{
+      width: 95.4%;
+      background: linear-gradient(180deg, #F6F1E9 0%, var(--ivory) 42%, var(--cream) 100%);
+      padding: clamp(12px, 2.2vw, 22px) clamp(18px, 4vw, 48px) clamp(10px, 1.9vw, 18px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      border-left: 1px solid rgba(255, 255, 255, 0.65);
+      border-right: 1px solid rgba(128, 100, 84, 0.2);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.9),
+        inset 0 -3px 8px rgba(128, 100, 84, 0.12);
+    }
+
+    /* Physical raised boutique sign plaque — warm ivory/cream matching the boutique facade */
+    .roqi-boutique-root .sign-plaque{
+      width: min(350px, 64%);
+      aspect-ratio: 3.1 / 1;
+      background: linear-gradient(160deg, #FBF8F3 0%, var(--cream) 58%, #ECE1D2 100%);
+      border: 1.5px solid var(--champagne);
+      outline: 1.5px solid rgba(185, 130, 82, 0.36);
+      outline-offset: 4px;
+      border-radius: 3px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(10px, 1.8vw, 18px) clamp(22px, 3.6vw, 38px);
+      box-shadow:
+        0 6px 14px rgba(51, 37, 31, 0.14),
+        0 2px 4px rgba(51, 37, 31, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95),
+        inset 0 -2px 5px rgba(181, 163, 147, 0.22);
+    }
+
+    /* Corner brass mounting pins for realism */
+    .roqi-boutique-root .sign-pin{
+      position: absolute;
+      width: clamp(4px, 0.6vw, 6px);
+      height: clamp(4px, 0.6vw, 6px);
+      border-radius: 50%;
+      background: radial-gradient(circle at 32% 32%, #EAD7C2 0%, var(--caramel) 60%, var(--caramel-dark) 100%);
+      box-shadow: 0 1px 2px rgba(51, 37, 31, 0.35);
+    }
+    .roqi-boutique-root .sign-pin.tl{ top: 6px; left: 6px; }
+    .roqi-boutique-root .sign-pin.tr{ top: 6px; right: 6px; }
+    .roqi-boutique-root .sign-pin.bl{ bottom: 6px; left: 6px; }
+    .roqi-boutique-root .sign-pin.br{ bottom: 6px; right: 6px; }
+
+    /* Supplied original ROQI logo — background removed, recolored to #4E372C warm cocoa */
+    .roqi-boutique-root #roqi-logo-img{
+      display: block;
+      max-width: 78%;
+      max-height: 68%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      object-position: center;
+      pointer-events: none;
+      user-select: none;
+      filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.72));
+    }
+
+    /* Thin architectural ledge separating fascia from columns & doorway */
+    .roqi-boutique-root .architrave{
+      width: 97%;
+      height: clamp(7px, 1.2vw, 12px);
+      background: linear-gradient(180deg, #FCF9F4 0%, var(--oatmeal) 60%, var(--soft-greige) 100%);
+      box-shadow:
+        0 6px 14px rgba(51, 37, 31, 0.22),
+        inset 0 1px 0 rgba(255, 255, 255, 0.85);
+      position: relative;
+      z-index: 10;
+      transform: translateZ(14px);
+    }
+
+    /* =====================================================================
+       2. MAIN FACADE BODY (LEFT PILASTER · DOORWAY · RIGHT PILASTER)
+       ===================================================================== */
+    .roqi-boutique-root .facade-body{
+      width: 95.4%;
+      display: grid;
+      grid-template-columns: 15.5% 1fr 15.5%;
+      align-items: stretch;
+      position: relative;
+      background: transparent;
+      transform-style: preserve-3d;
+    }
+
+    /* Fluted architectural pilasters on both sides */
+    .roqi-boutique-root .pilaster{
+      background: linear-gradient(180deg, var(--ivory) 0%, var(--cream) 52%, var(--oatmeal) 100%);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: clamp(10px, 1.6vw, 18px) 0 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.7);
+      z-index: 4;
+      transform: translateZ(10px);
+    }
+
+    .roqi-boutique-root .pilaster--left{
+      border-left: 1px solid rgba(255, 255, 255, 0.7);
+      box-shadow:
+        inset -8px 0 14px rgba(128, 100, 84, 0.14),
+        inset 2px 0 0 rgba(255, 255, 255, 0.7);
+    }
+
+    .roqi-boutique-root .pilaster--right{
+      border-right: 1px solid rgba(128, 100, 84, 0.22);
+      box-shadow:
+        inset 8px 0 14px rgba(128, 100, 84, 0.14),
+        inset -2px 0 0 rgba(128, 100, 84, 0.1);
+    }
+
+    /* Subtle architectural vertical flutes */
+    .roqi-boutique-root .pilaster-flutes{
+      position: absolute;
+      inset: clamp(16px, 2.8vw, 30px) 18% clamp(26px, 4.4vw, 48px);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: clamp(3px, 0.6vw, 7px);
+      pointer-events: none;
+    }
+
+    .roqi-boutique-root .pilaster-flutes span{
+      border-radius: 99px;
+      background: linear-gradient(90deg, rgba(128, 100, 84, 0.1) 0%, rgba(255, 255, 255, 0.48) 55%, rgba(128, 100, 84, 0.08) 100%);
+      box-shadow: inset 1px 0 2px rgba(128, 100, 84, 0.08);
+    }
+
+    /* Pilaster base plinth */
+    .roqi-boutique-root .pilaster-base{
+      width: 100%;
+      height: clamp(22px, 3.8vw, 40px);
+      background: linear-gradient(180deg, var(--beige) 0%, var(--warm-stone) 35%, var(--soft-greige) 100%);
+      border-top: 2px solid var(--ivory);
+      box-shadow: inset 0 2px 4px rgba(128, 100, 84, 0.14);
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Minimalist brushed-brass wall sconce mounted on each pilaster */
+    .roqi-boutique-root .sconce{
+      position: relative;
+      margin-top: clamp(22px, 4.2vw, 48px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 3;
+    }
+
+    .roqi-boutique-root .sconce-glow{
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: clamp(58px, 10vw, 110px);
+      height: clamp(82px, 14vw, 150px);
+      transform: translate(-50%, -50%);
+      background: radial-gradient(ellipse at center, rgba(255, 229, 186, 0.46) 0%, rgba(217, 169, 114, 0.16) 44%, transparent 74%);
+      pointer-events: none;
+    }
+
+    .roqi-boutique-root .sconce-fixture{
+      position: relative;
+      width: clamp(8px, 1.4vw, 14px);
+      height: clamp(24px, 4vw, 42px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .roqi-boutique-root .sconce-glass{
+      width: 100%;
+      height: 100%;
+      border-radius: 99px;
+      background: linear-gradient(180deg, #FFFDF8 0%, #FFE9C2 55%, #F4CE95 100%);
+      box-shadow:
+        0 0 12px rgba(248, 208, 145, 0.72),
+        0 0 24px rgba(217, 169, 114, 0.32),
+        inset 0 0 4px rgba(255, 255, 255, 0.9);
+      position: relative;
+    }
+
+    .roqi-boutique-root .sconce-band{
+      position: absolute;
+      top: 50%;
+      left: -2px;
+      right: -2px;
+      height: clamp(4px, 0.7vw, 7px);
+      transform: translateY(-50%);
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--caramel-dark) 0%, var(--champagne) 48%, var(--caramel) 100%);
+      box-shadow: 0 2px 4px rgba(51, 37, 31, 0.25);
+    }
+
+    /* =====================================================================
+       3. DOORWAY ALCOVE & BOUTIQUE INTERIOR
+       ===================================================================== */
+    .roqi-boutique-root .doorway-frame{
+      position: relative;
+      aspect-ratio: 4 / 3;
+      width: 100%;
+      background: transparent;
+      transform-style: preserve-3d;
+      /* Inner doorway recess frame */
+      border-top: clamp(6px, 1vw, 11px) solid var(--oatmeal);
+      border-left: clamp(5px, 0.8vw, 9px) solid var(--warm-stone);
+      border-right: clamp(5px, 0.8vw, 9px) solid var(--warm-stone);
+      box-shadow:
+        inset 0 10px 22px rgba(51, 37, 31, 0.24),
+        inset 10px 0 18px rgba(51, 37, 31, 0.14),
+        inset -10px 0 18px rgba(51, 37, 31, 0.14);
+    }
+
+    /* Interior layer seated cleanly behind the swinging doors */
+    .roqi-boutique-root .interior-wrap{
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: var(--cream);
+      z-index: 1;
+      transform: translateZ(0px);
+      transform-origin: center center;
+    }
+
+    .roqi-boutique-root .interior-img{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center bottom;
+      display: block;
+      transition: filter var(--door-duration) var(--door-ease), transform 0.7s ease-out;
+      filter: brightness(0.92) saturate(0.98);
+    }
+
+    .roqi-boutique-root .boutique.is-open .interior-img{
+      filter: brightness(1.02) saturate(1.02);
+    }
+
+    /* Soft warm ambient ceiling wash inside the doorway */
+    .roqi-boutique-root .interior-light-wash{
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 68% 42% at 50% 0%, rgba(255, 240, 212, 0.34) 0%, transparent 72%),
+        linear-gradient(180deg, rgba(51, 37, 31, 0.12) 0%, transparent 18%, transparent 86%, rgba(51, 37, 31, 0.1) 100%);
+      transition: opacity var(--door-duration) var(--door-ease);
+    }
+
+    .roqi-boutique-root .boutique.is-open .interior-light-wash{
+      opacity: 0.72;
+    }
+
+    /* Inner ambient shadow cast by the opening doors onto the edges */
+    .roqi-boutique-root .interior-shadow{
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      box-shadow: inset 0 14px 28px rgba(51, 37, 31, 0.22);
+      transition: opacity var(--door-duration) var(--door-ease);
+    }
+
+    /* Architectural recessed soffit downlight at top of entrance */
+    .roqi-boutique-root .transom-downlight{
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%) translateZ(3px);
+      width: clamp(32px, 5vw, 56px);
+      height: clamp(4px, 0.65vw, 7px);
+      border-radius: 0 0 99px 99px;
+      background: radial-gradient(ellipse at center, #FFF7E8 0%, #F1C98D 70%, transparent 100%);
+      box-shadow: 0 4px 16px rgba(248, 213, 152, 0.68);
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    /* =====================================================================
+       4. TWO 2.5D OUTWARD-SWINGING BOUTIQUE DOORS
+       Left door hinged at left center -> rotates -122deg (outward left)
+       Right door hinged at right center -> rotates +122deg (outward right)
+       Both remain visibly attached to hinges after opening.
+       ===================================================================== */
+    .roqi-boutique-root .doors-stage{
+      position: absolute;
+      inset: 0;
+      display: flex;
+      transform-style: preserve-3d;
+      transform: translateZ(4px);
+      z-index: 8;
+      cursor: pointer;
+    }
+
+    .roqi-boutique-root .door{
+      position: relative;
+      width: 50%;
+      height: 100%;
+      transform-style: preserve-3d;
+      transition: transform var(--door-duration) var(--door-ease);
+      will-change: transform;
+    }
+
+    /* Closed state: doors meet precisely in the center */
+    .roqi-boutique-root .door--left{
+      transform-origin: left center;
+      transform: rotateY(0deg);
+    }
+
+    .roqi-boutique-root .door--right{
+      transform-origin: right center;
+      transform: rotateY(0deg);
+    }
+
+    /* Open state: outward swing keeping both doors fully visible on the sides */
+    .roqi-boutique-root .boutique.is-open .door--left{
+      transform: rotateY(calc(var(--door-open-angle) * -1));
+    }
+
+    .roqi-boutique-root .boutique.is-open .door--right{
+      transform: rotateY(var(--door-open-angle));
+    }
+
+    /* Front & back door faces for true 3D appearance when swung past 90deg */
+    .roqi-boutique-root .door-face{
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      display: flex;
+      flex-direction: column;
+      padding: clamp(7px, 1.3vw, 15px);
+      gap: clamp(7px, 1.2vw, 14px);
+      background: linear-gradient(180deg, #FBF8F3 0%, var(--ivory) 46%, var(--cream) 100%);
+      border: 1px solid rgba(181, 163, 147, 0.52);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.9),
+        inset 0 0 16px rgba(181, 163, 147, 0.14);
+    }
+
+    .roqi-boutique-root .door-face--front{
+      transform: translateZ(3px);
+    }
+
+    .roqi-boutique-root .door-face--back{
+      transform: rotateY(180deg) translateZ(3px);
+      background: linear-gradient(180deg, #F5EFE5 0%, var(--oatmeal) 65%, var(--beige) 100%);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.65),
+        inset 0 0 22px rgba(80, 60, 48, 0.14);
+    }
+
+    /* Thin 3D side edge on meeting stile so the doors have real thickness */
+    .roqi-boutique-root .door-edge{
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 6px;
+      background: linear-gradient(180deg, var(--warm-stone) 0%, var(--taupe) 100%);
+    }
+/*
+    .roqi-boutique-root .door--left .door-edge{
+      right: 0;
+      transform: rotateY(90deg) translateZ(3px);
+    }
+
+    .roqi-boutique-root .door--right .door-edge{
+      left: 0;
+      transform: rotateY(-90deg) translateZ(3px);
+    }*/
+
+    /* Subtle center meeting seam (astragal) */
+    .roqi-boutique-root .door--left .door-face--front{
+      border-right: 1.5px solid rgba(128, 100, 84, 0.38);
+    }
+    .roqi-boutique-root .door--right .door-face--front{
+      border-left: 1.5px solid rgba(128, 100, 84, 0.25);
+    }
+
+    /* Upper frosted/translucent glass pane with champagne mullions */
+    .roqi-boutique-root .door-glass{
+      flex: 1 1 65%;
+      position: relative;
+      border-radius: 2px;
+      border: clamp(2px, 0.38vw, 4px) solid var(--warm-stone);
+      background: linear-gradient(
+        135deg,
+        rgba(248, 245, 239, 0.42) 0%,
+        rgba(232, 220, 204, 0.16) 42%,
+        rgba(255, 248, 234, 0.36) 54%,
+        rgba(216, 196, 176, 0.22) 100%
+      );
+      box-shadow:
+        inset 0 2px 10px rgba(51, 37, 31, 0.12),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.72),
+        0 1px 0 rgba(255, 255, 255, 0.85);
+      overflow: hidden;
+      backdrop-filter: blur(1.8px);
+      -webkit-backdrop-filter: blur(1.8px);
+    }
+
+    .roqi-boutique-root .door-face--back .door-glass{
+      backdrop-filter: blur(1px);
+      -webkit-backdrop-filter: blur(1px);
+      background: linear-gradient(
+        135deg,
+        rgba(248, 245, 239, 0.34) 0%,
+        rgba(220, 206, 190, 0.2) 55%,
+        rgba(243, 235, 221, 0.28) 100%
+      );
+    }
+
+    /* Diagonal glass reflection sheen */
+    .roqi-boutique-root .door-glass::before{
+      content: "";
+      position: absolute;
+      inset: -20%;
+      background: linear-gradient(
+        118deg,
+        transparent 30%,
+        rgba(255, 255, 255, 0.46) 42%,
+        rgba(255, 255, 255, 0.12) 48%,
+        transparent 56%
+      );
+      pointer-events: none;
+    }
+
+    /* Elegant champagne brass mullion grid inside each door glass */
+    .roqi-boutique-root .mullion-v{
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: clamp(2px, 0.28vw, 3px);
+      transform: translateX(-50%);
+      background: linear-gradient(90deg, var(--champagne) 0%, var(--ivory) 50%, var(--taupe) 100%);
+      box-shadow: 0 0 3px rgba(51, 37, 31, 0.14);
+    }
+
+    .roqi-boutique-root .mullion-h{
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: clamp(2px, 0.28vw, 3px);
+      background: linear-gradient(180deg, var(--ivory) 0%, var(--champagne) 55%, var(--taupe) 100%);
+      box-shadow: 0 1px 2px rgba(51, 37, 31, 0.12);
+    }
+    .roqi-boutique-root .mullion-h.top{ top: 32%; }
+    .roqi-boutique-root .mullion-h.mid{ top: 66%; }
+
+    /* Lower recessed wood wainscoting panel */
+    .roqi-boutique-root .door-panel{
+      flex: 0 0 26%;
+      position: relative;
+      background: linear-gradient(180deg, #EFE7DA 0%, var(--beige) 100%);
+      border: 1.5px solid var(--soft-greige);
+      border-radius: 2px;
+      padding: clamp(5px, 0.8vw, 9px);
+      box-shadow:
+        inset 0 2px 5px rgba(128, 100, 84, 0.16),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.72),
+        0 1px 0 rgba(255, 255, 255, 0.8);
+    }
+
+    .roqi-boutique-root .door-panel-inner{
+      width: 100%;
+      height: 100%;
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      box-shadow: inset 0 1px 3px rgba(128, 100, 84, 0.12);
+      background: linear-gradient(175deg, #F6F0E6 0%, #E7DACA 100%);
+    }
+
+    /* Slender brushed-brass vertical pull handle */
+    .roqi-boutique-root .door-handle{
+      position: absolute;
+      top: 56%;
+      width: clamp(5px, 0.72vw, 8px);
+      height: clamp(32px, 5.2vw, 56px);
+      transform: translateY(-50%);
+      border-radius: 99px;
+      background: linear-gradient(90deg, var(--caramel-dark) 0%, var(--caramel-light) 42%, #F1DFCA 62%, var(--caramel) 100%);
+      box-shadow:
+        0 4px 8px rgba(51, 37, 31, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.7);
+      z-index: 4;
+    }
+
+    /* Handle mounting standoffs */
+    .roqi-boutique-root .door-handle::before, .roqi-boutique-root .door-handle::after{
+      content: "";
+      position: absolute;
+      left: 50%;
+      width: clamp(7px, 0.9vw, 10px);
+      height: clamp(4px, 0.55vw, 6px);
+      transform: translateX(-50%);
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--caramel-dark), var(--champagne), var(--caramel-dark));
+    }
+    .roqi-boutique-root .door-handle::before{ top: 14%; }
+    .roqi-boutique-root .door-handle::after{ bottom: 14%; }
+
+    .roqi-boutique-root .door--left .door-face--front .door-handle{ right: clamp(8px, 1.4vw, 16px); }
+    .roqi-boutique-root .door--right .door-face--front .door-handle{ left: clamp(8px, 1.4vw, 16px); }
+
+    /* On back face, mirror handle side so it sits cleanly on meeting stile */
+    .roqi-boutique-root .door--left .door-face--back .door-handle{ left: clamp(8px, 1.4vw, 16px); }
+    .roqi-boutique-root .door--right .door-face--back .door-handle{ right: clamp(8px, 1.4vw, 16px); }
+
+    /* Realistic brass barrel hinges attached along outer frame edges */
+    .roqi-boutique-root .door-hinge{
+      position: absolute;
+      width: clamp(4px, 0.55vw, 6px);
+      height: clamp(14px, 2.2vw, 24px);
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--caramel-dark) 0%, var(--champagne) 48%, var(--caramel) 100%);
+      box-shadow: 0 1px 3px rgba(51, 37, 31, 0.35);
+      z-index: 6;
+      pointer-events: none;
+    }
+    .roqi-boutique-root .door--left .door-hinge{ left: -2px; }
+    .roqi-boutique-root .door--right .door-hinge{ right: -2px; }
+    .roqi-boutique-root .door-hinge.h1{ top: 12%; }
+    .roqi-boutique-root .door-hinge.h2{ top: 48%; }
+    .roqi-boutique-root .door-hinge.h3{ top: 82%; }
+
+    /* =====================================================================
+       5. THRESHOLD STEP, LIGHT SPILL & MINIMAL EXTERIOR PLANTERS
+       ===================================================================== */
+    .roqi-boutique-root .threshold-wrap{
+      width: 100%;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 6;
+      transform: translateZ(14px);
+    }
+
+    .roqi-boutique-root .threshold-top{
+      width: 97.6%;
+      height: clamp(8px, 1.25vw, 13px);
+      background: linear-gradient(180deg, #FBF8F3 0%, var(--oatmeal) 62%, var(--warm-stone) 100%);
+      border-radius: 2px 2px 0 0;
+      position: relative;
+      overflow: hidden;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    }
+
+    /* Warm interior light spilling gently across the marble threshold when open */
+    .roqi-boutique-root .threshold-light-spill{
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 64% 120% at 50% 0%, rgba(255, 232, 189, 0.8) 0%, transparent 72%);
+      opacity: 0.25;
+      transition: opacity var(--door-duration) var(--door-ease);
+    }
+
+    .roqi-boutique-root .boutique.is-open .threshold-light-spill{
+      opacity: 0.95;
+    }
+
+    .roqi-boutique-root .threshold-base{
+      width: 100%;
+      height: clamp(10px, 1.6vw, 17px);
+      background: linear-gradient(180deg, var(--beige) 0%, var(--soft-greige) 55%, #B7AAA0 100%);
+      border-radius: 0 0 3px 3px;
+      box-shadow: 0 14px 28px rgba(15, 9, 6, 0.55);
+    }
+
+    /* Restraint decorative ceramic planters flanking entrance */
+    .roqi-boutique-root .planter{
+      position: absolute;
+      bottom: clamp(10px, 1.6vw, 16px);
+      width: clamp(32px, 5.8vw, 62px);
+      height: auto;
+      z-index: 9;
+      pointer-events: none;
+      filter: drop-shadow(0 8px 10px rgba(38, 25, 19, 0.34));
+    }
+
+    .roqi-boutique-root .planter--left{
+      left: clamp(2px, 1.2%, 12px);
+    }
+
+    .roqi-boutique-root .planter--right{
+      right: clamp(2px, 1.2%, 12px);
+      transform: scaleX(-1);
+    }
+
+
+    /* =====================================================================
+       7. RESPONSIVE ADAPTATIONS (TABLET & MOBILE)
+       Keeps both swung-open doors fully visible inside smaller viewports.
+       ===================================================================== */
+    @media (max-width: 900px) {
+      .roqi-boutique-root{
+        --boutique-width: min(620px, 100%);
+        --door-open-angle: 118deg;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .roqi-boutique-root{
+        --boutique-width: 100%;
+        --door-open-angle: 114deg;
+      }
+
+      .roqi-boutique-root .stage-wrapper{
+        padding: 0;
+      }
+
+      .roqi-boutique-root .sign-plaque{
+        width: 82%;
+        outline-offset: 2px;
+      }
+
+      .roqi-boutique-root .logo-slot-placeholder .slot-hint{
+        display: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .roqi-boutique-root{
+        --door-duration: 0.45s;
+      }
+      .roqi-boutique-root .boutique{
+        transition: none;
+      }
+    }
+  
+
+
+/* =========================================
+   ROQI BOUTIQUE INLINE INTEGRATION
+   ========================================= */
+.hero-boutique {
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.roqi-boutique-root {
+    --boutique-width: min(480px, 100%);
+    width: 100%;
+    max-width: 480px;
+    min-width: 0;
+    margin-inline: auto;
+    position: relative;
+}
+
+.roqi-boutique-root .stage-wrapper {
+    width: 100%;
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+}
+
+.roqi-boutique-root .boutique-viewport {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.roqi-boutique-root .boutique {
+    width: 100%;
+}
+
+@media (max-width: 1000px) and (min-width: 769px) {
+    .roqi-boutique-root {
+        max-width: 420px;
+    }
+}
+
+@media (max-width: 768px) {
+    .roqi-boutique-root {
+        max-width: 390px;
+    }
+}
+
+@media (max-width: 420px) {
+    .roqi-boutique-root {
+        max-width: 350px;
+    }
+}
+@media (max-width:700px){
+     .navbar {
+        min-height: 75px;
+        position: relative;
+    }
+
+    .logo img {
+        width: 90px;
+    }
+
+    
+
+}
+

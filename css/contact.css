@@ -1,0 +1,551 @@
+/* =========================================
+   ROQI - CONTACT PAGE
+========================================= */
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+     background-color: #F8F5EF;
+    color: #33251F;
+    font-family: 'Zain', sans-serif;
+    overflow-x: hidden;
+}
+
+
+/* NAVBAR */
+
+.main-header{
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color:var(--bg-dark);
+}
+.main-header::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image: url("../images/hero/roqi-line-pattern.png");
+    background-repeat: repeat;
+    background-size: 260px 260px;
+    background-position: center;
+
+    opacity: 0.12;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.navbar {
+    width: 92%;
+    max-width: 1400px;
+    min-height: 90px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    direction: rtl;
+}
+
+.logo img {
+    width: 120px;
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin-left: 300px;
+}
+
+.nav-links a {
+    color: #F8F5EF;
+    text-decoration: none;
+    font-family: var(--font-arabic);
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #D8C4B0;
+}
+
+
+/* MOBILE MENU */
+
+#menu-toggle {
+    display: none;
+}
+
+.menu-toggle {
+    display: none;
+}
+/* =========================================
+   CONTACT HERO
+========================================= */
+
+.contact-hero {
+    min-height: 620px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(35, 25, 20, 0.48),
+            rgba(35, 25, 20, 0.48)
+        ),
+        url("../images/hero/contact-hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 120px 25px 70px;
+}
+
+.contact-hero-content {
+    max-width: 750px;
+    color: #F8F5EF;
+}
+
+.contact-hero-content span {
+    display: block;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 18px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.contact-hero-content h1 {
+    font-size: 60px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.contact-hero-content p {
+    font-size: 21px;
+    line-height: 1.9;
+    max-width: 620px;
+    margin: auto;
+}
+/* =========================================
+   CONTACT INTRO
+========================================= */
+
+.contact-intro {
+    padding: 110px 8%;
+    background-color: #F8F5EF;
+}
+
+.contact-intro-content {
+    max-width: 700px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.contact-intro-content span,
+.order-heading span {
+    display: block;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 17px;
+    letter-spacing: 3px;
+    color: #B98252;
+    margin-bottom: 12px;
+}
+
+.contact-intro-content h2,
+.order-heading h2 {
+    font-size: 45px;
+    font-weight: 500;
+    color: #33251F;
+    margin-bottom: 20px;
+}
+
+.contact-intro-content p {
+    font-size: 20px;
+    line-height: 1.9;
+    color: #806454;
+}
+
+.contact-methods {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.contact-method {
+    padding: 40px 35px;
+    background-color: #FAF8F4;
+    border: 1px solid #E2D6CA;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.contact-method:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(51, 37, 31, 0.07);
+}
+
+.contact-method > span {
+    display: block;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 23px;
+    color: #B98252;
+    margin-bottom: 18px;
+}
+
+.contact-method h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+    font-weight: 500;
+    color: #594337;
+    margin-bottom: 12px;
+}
+
+.contact-method p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #806454;
+    margin-bottom: 25px;
+}
+
+.contact-link {
+    display: inline-block;
+    color: #594337;
+    text-decoration: none;
+    font-size: 18px;
+    border-bottom: 1px solid #B98252;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+.contact-link:hover {
+    color: #B98252;
+}
+/* =========================================
+   HOW TO ORDER
+========================================= */
+
+.contact-order {
+    padding: 110px 8%;
+    background-color: #F3EBDD;
+}
+
+.order-heading {
+    max-width: 700px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.order-heading p {
+    font-size: 20px;
+    line-height: 1.9;
+    color: #806454;
+}
+
+.order-steps {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.order-step {
+    padding: 30px 22px;
+    border-top: 1px solid #BFA58E;
+    transition: transform 0.35s ease;
+}
+
+.order-step:hover {
+    transform: translateY(-6px);
+}
+
+.order-step > span {
+    display: block;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 27px;
+    color: #B98252;
+    margin-bottom: 20px;
+}
+
+.order-step h3 {
+    font-size: 27px;
+    font-weight: 500;
+    color: #594337;
+    margin-bottom: 12px;
+}
+
+.order-step p {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #806454;
+}
+.footer{
+    
+    min-height: 40vh;
+    width: 100%;
+    background-color: #594337;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+.img-footer{
+    width: 80px;
+    padding-top: 10px;
+    
+    
+}
+.footer p{
+    color: var(--color-ivory);
+    text-align: center;
+    padding-top: 20px;
+    font-size: 20px;
+    font-family: "Zain";
+   
+    
+}
+.footer .child{
+    color: white;
+    text-align: center;
+    padding-top: 10px;
+    font-size: 10px;
+    font-family: "Zain";
+    padding-top: 20px;
+
+}
+/* =========================================
+   CONTACT PAGE - RESPONSIVE
+========================================= */
+
+/* TABLET */
+@media (max-width: 1000px) {
+
+    /* HERO */
+    .contact-hero {
+        min-height: 540px;
+        padding: 120px 35px 70px;
+    }
+
+    .contact-hero-content {
+        max-width: 650px;
+    }
+
+    .contact-hero-content h1 {
+        font-size: 50px;
+    }
+
+    .contact-hero-content p {
+        font-size: 19px;
+    }
+
+    /* INTRO */
+    .contact-intro,
+    .contact-order {
+        padding: 85px 6%;
+    }
+
+    .contact-methods {
+        gap: 18px;
+    }
+
+    .contact-method {
+        padding: 32px 25px;
+    }
+
+    /* ORDER */
+    .order-steps {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+}
+
+
+/* MOBILE */
+@media (max-width: 700px) {
+
+    /* NAVBAR */
+    .navbar {
+        width: 90%;
+        min-height: 75px;
+        position: relative;
+    }
+
+    .logo img {
+        width: 95px;
+    }
+.navbar-collapse {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 190px;
+    z-index: 1001;
+
+    background: rgba(51, 37, 31, 0.97);
+    border: 1px solid var(--color-champagne);
+    border-radius: 10px;
+    padding: 15px;
+}
+  .navbar-collapse .nav-links {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        gap: 18px;
+        direction: rtl;
+    }
+
+    .navbar-collapse .nav-links li {
+        width: 100%;
+        text-align: right;
+    }
+
+    .navbar-collapse .nav-links a {
+        display: block;
+        width: 100%;
+        text-align: right;
+    }
+    .navbar-toggler {
+    border: 1px solid var(--color-champagne);
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) saturate(100%)
+            invert(83%) sepia(13%)
+            saturate(504%) hue-rotate(349deg)
+            brightness(91%) contrast(88%);
+}
+   
+
+    /* INTRO */
+    .contact-intro {
+        padding: 65px 22px;
+    }
+
+    .contact-intro-content {
+        margin: 38px;
+    }
+
+    .contact-intro-content span,
+    .order-heading span {
+        font-size: 15px;
+        letter-spacing: 2px;
+    }
+
+    .contact-intro-content h2,
+    .order-heading h2 {
+        font-size: 34px;
+        line-height: 1.5;
+        margin-bottom: 14px;
+    }
+
+    .contact-intro-content p {
+        font-size: 17px;
+        line-height: 1.8;
+    }
+
+    .contact-methods {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .contact-method {
+        padding: 28px 24px;
+    }
+
+    .contact-method > span {
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+
+    .contact-method h3 {
+        font-size: 26px;
+    }
+
+    .contact-method p {
+        font-size: 16px;
+        margin-bottom: 18px;
+    }
+
+    .contact-link {
+        font-size: 17px;
+    }
+
+
+    /* HOW TO ORDER */
+    .contact-order {
+        padding: 65px 22px;
+    }
+
+    .order-heading {
+        margin-bottom: 35px;
+    }
+    .order-heading p {
+        font-size: 17px;
+        line-height: 1.8;
+    }
+
+    .order-steps {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .order-step {
+        padding: 24px 18px;
+    }
+
+    .order-step > span {
+        font-size: 23px;
+        margin-bottom: 10px;
+    }
+
+    .order-step h3 {
+        font-size: 23px;
+    }
+
+    .order-step p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+
+    /* FOOTER */
+    .footer {
+        min-height: 230px;
+        padding: 30px 20px;
+    }
+
+    .img-footer {
+        width: 70px;
+    }
+
+    .footer p {
+        font-size: 17px;
+    }
+
+    .footer .child {
+        font-size: 12px;
+    }
+}
