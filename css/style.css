@@ -92,6 +92,8 @@ body{
     text-align: right;
     direction: rtl;
     overflow: hidden;
+    position: relative;
+    isolation: isolate;
 }
 
 
